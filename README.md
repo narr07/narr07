@@ -8,26 +8,23 @@
 
 ### 🌐 Featured Platforms & Projects
 
-| Project&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; | Description | Stack |
+| Project | Description | Stack |
 | :--- | :--- | :--- |
-| [![permadi.dev](assets/badges/permadi.svg)](https://permadi.dev/) | Personal portfolio, tech blog, and notes on teaching | ![Nuxt][nuxt] ![Nuxt Content][content] ![Tailwind CSS][tailwind] |
-| [![NILUJI](assets/badges/niluji.svg)](https://niluji.permadi.dev/) | Offline computer-based exams for primary schools: the teacher's laptop is the exam server, students join from a phone or laptop on the same WiFi | ![Nuxt][nuxt] ![Nuxt UI][nuxtui] ![Tauri][tauri] ![Rust][rust] ![Android][android] |
-| [![NILAPOR](assets/badges/nilapor.svg)](https://nilapor.permadi.dev/) | Report card app for primary schools: syncs with Dapodik, teachers enter grades from a laptop or phone, prints report cards per class | ![Nuxt][nuxt] ![Nuxt UI][nuxtui] ![Tauri][tauri] ![Rust][rust] ![Android][android] |
-| [![SiLajur](assets/badges/silajur.svg)](https://lajur.web.id/) | Read-only ARKAS companion for school fund (BOSP) reports, formerly SIBOS | ![Nuxt][nuxt] ![Nuxt UI][nuxtui] ![Tauri][tauri] ![Rust][rust] |
-| [![SDN Teja II](assets/badges/sdnteja2.svg)](https://sdnteja2.sch.id/) | Official website of SD Negeri Teja II: school news, profile, and alumni | ![Nuxt][nuxt] ![Nuxt UI][nuxtui] ![Nuxt Content][content] ![Tailwind CSS][tailwind] |
-| [![FlashTraffic](assets/badges/flashtraffic.svg)](https://flashtraffic.permadi.dev/) | Desktop web traffic simulator with analytics attribution | ![Nuxt][nuxt] ![Nuxt UI][nuxtui] ![Tauri][tauri] ![Rust][rust] |
-| [![Nuxt PDF Kit](assets/badges/nuxt-pdf-kit.svg)](https://nuxtpdfkit.permadi.dev/) | PDF viewer and renderer module for Nuxt | ![Nuxt module][module] ![TypeScript][ts] |
-| [![Nuxt GSheet](assets/badges/nuxt-gsheet.svg)](https://nuxtgsheet.permadi.dev/) | Read Google Sheets data in Nuxt without a backend | ![Nuxt module][module] ![TypeScript][ts] |
+| [![permadi.dev](assets/badges/permadi.svg)](https://permadi.dev/) | Personal portfolio and tech blog | ![Nuxt][nuxt] ![Tailwind CSS][tailwind] |
+| [![NILUJI](assets/badges/niluji.svg)](https://niluji.permadi.dev/) | Offline computer-based exams for primary schools | ![Nuxt][nuxt] ![Tauri][tauri] ![Rust][rust] ![Android][android] |
+| [![NILAPOR](assets/badges/nilapor.svg)](https://nilapor.permadi.dev/) | Report card app for primary schools, synced with Dapodik | ![Nuxt][nuxt] ![Tauri][tauri] ![Rust][rust] ![Android][android] |
+| [![SiLajur](assets/badges/silajur.svg)](https://lajur.web.id/) | Read-only ARKAS companion for BOSP fund reports | ![Nuxt][nuxt] ![Tauri][tauri] ![Rust][rust] |
+| [![SDN Teja II](assets/badges/sdnteja2.svg)](https://sdnteja2.sch.id/) | Official website of SD Negeri Teja II | ![Nuxt][nuxt] ![Tailwind CSS][tailwind] |
+| [![FlashTraffic](assets/badges/flashtraffic.svg)](https://flashtraffic.permadi.dev/) | Desktop web traffic simulator | ![Nuxt][nuxt] ![Tauri][tauri] ![Rust][rust] |
+| [![Nuxt PDF Kit](assets/badges/nuxt-pdf-kit.svg)](https://nuxtpdfkit.permadi.dev/) | PDF viewer and renderer module for Nuxt | ![Nuxt][nuxt] ![TypeScript][ts] |
+| [![Nuxt GSheet](assets/badges/nuxt-gsheet.svg)](https://nuxtgsheet.permadi.dev/) | Read Google Sheets data in Nuxt, no backend | ![Nuxt][nuxt] ![TypeScript][ts] |
 
-[nuxt]: https://img.shields.io/badge/Nuxt-00DC82?style=flat-square&logo=nuxt&logoColor=white
-[nuxtui]: https://img.shields.io/badge/Nuxt_UI-00DC82?style=flat-square&logo=nuxt&logoColor=white
-[content]: https://img.shields.io/badge/Nuxt_Content-00DC82?style=flat-square&logo=nuxt&logoColor=white
-[module]: https://img.shields.io/badge/Nuxt_Module-00DC82?style=flat-square&logo=nuxt&logoColor=white
-[tauri]: https://img.shields.io/badge/Tauri-24C8D8?style=flat-square&logo=tauri&logoColor=white
-[rust]: https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white
-[android]: https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white
-[tailwind]: https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white
-[ts]: https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white
+[nuxt]: https://img.shields.io/badge/-00DC82?style=flat-square&logo=nuxt&logoColor=white "Nuxt"
+[tauri]: https://img.shields.io/badge/-24C8D8?style=flat-square&logo=tauri&logoColor=white "Tauri"
+[rust]: https://img.shields.io/badge/-000000?style=flat-square&logo=rust&logoColor=white "Rust"
+[android]: https://img.shields.io/badge/-3DDC84?style=flat-square&logo=android&logoColor=white "Android"
+[tailwind]: https://img.shields.io/badge/-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white "Tailwind CSS"
+[ts]: https://img.shields.io/badge/-3178C6?style=flat-square&logo=typescript&logoColor=white "TypeScript"
 
 [![narr07 Nuxter profile](https://nuxters.nuxt.com/card/narr07/og.png)](https://nuxters.nuxt.com/narr07)
 
